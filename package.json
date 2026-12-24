@@ -1,0 +1,9 @@
+{
+  "name": "sahi-pata-flat",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Sahi Pata 2.0 - flat Vercel bundle",
+  "engines": {
+    "node": ">=20"
+  }
+}
